@@ -24,3 +24,4 @@ The compressed data is simply loaded. Nothing else is done here.
 This function is called when a compressed chunk is received from the server. It will only initiate basic facts about the chunk and initiate the compressed data. A job will be sent to the thread pool to request unpacking of the chunk.
 
 # chunkprocess.cpp: Task()
+The chunk will be uncompressed and saved to the cache. A "dirty" flag is set, to indicate that the list of visible triangles need to be recomputed.
