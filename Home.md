@@ -11,3 +11,5 @@ There is a blog at [Google+ Ephenation](https://plus.google.com/u/0/b/1169613222
 By default, the client will connect to ephenation.net, where a server is available. But a license key is needed, which can be created for free at www.ephenation.net.
 
 For some implemenation details, see [[Design]].
+
+For future plans, see [[TODO]].
