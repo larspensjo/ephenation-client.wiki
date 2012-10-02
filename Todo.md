@@ -5,6 +5,7 @@ Instead of defining "issues" for everything, this is a list of possibilities and
 * There are only two kinds of monster models. This should be extended to more types.
 * It could be possible to have a better physical simulation. For example, when walking on ground that slopes, one leg should fall lower than the other.
 * The models shown for other players is even worse than the frog.
+* Monsters can have more variations, using colors and textures, for the same model.
 
 # Sound
 * There should be sound from monsters moving.
@@ -24,9 +25,21 @@ Instead of defining "issues" for everything, this is a list of possibilities and
 
 # Chunk drawing
 * The borders between the chunks can be seen today. There is a mechanism to make the world smooth, which need to be improved.
+* The underground look need to be improved. E.g. adding stalactites, wet surfaces.
 
 # Magical portals
 * There should be a tool tip with information that says a little about the destination.
 
 # General graphical techniques
 * Implement for [Screen Space Ambient Occlusion](http://en.wikipedia.org/wiki/Screen_space_ambient_occlusion). There is an attempt already, but it doesn't work.
+* Use compressed textures. This will save GP memory, as well as speed up rendering.
+* Use a [LOD](http://en.wikipedia.org/wiki/Level_of_detail) algorithm for chunks.
+
+# Combat
+* The attack buttons should be shown in the UI, with tooltips.
+
+# Installation
+* Support distribution to Linux
+
+# Resource allocation
+* Chunks are not freed from RAM. Sooner or later, the game client will run out of RAM and crash. But it seems to take a while.
