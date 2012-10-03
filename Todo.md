@@ -34,6 +34,7 @@ Instead of defining "issues" for everything, this is a list of possibilities and
 * Implement for [Screen Space Ambient Occlusion](http://en.wikipedia.org/wiki/Screen_space_ambient_occlusion). There is an attempt already, but it doesn't work.
 * Use compressed textures. This will save GP memory, as well as speed up rendering.
 * Use a [LOD](http://en.wikipedia.org/wiki/Level_of_detail) algorithm for chunks.
+* The current use of billboarding is only basic. Trees far away are replaced, and shadows from trees are replaced. But it is too easy to notice the change. The technique can be extended to more types of objects.
 
 # Combat
 * The attack buttons should be shown in the UI, with tooltips.
