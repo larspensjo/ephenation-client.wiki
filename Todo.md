@@ -6,6 +6,7 @@ Instead of defining "issues" for everything, this is a list of possibilities and
 * It could be possible to have a better physical simulation. For example, when walking on ground that slopes, one leg should fall lower than the other.
 * The models shown for other players is even worse than the frog.
 * Monsters can have more variations, using colors and textures, for the same model.
+* Investigate the use of [IQM files](http://lee.fov120.com/iqm/) for models instead of dae (Collada files).
 
 # Sound
 * There should be sound from monsters moving.
