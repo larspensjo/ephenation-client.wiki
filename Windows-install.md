@@ -20,12 +20,12 @@ In the same place as the toolchain settings, choose the tab “Additional paths�
 `make install`  
 1. Download and unpack Assimp 2.0. This version contains a special support for MinGW. Start a MinGW shell, and go to the “code” sub folder. Execute the following commands. There is no automatic “make install” for MinGW.  
 `make -f makefile.mingw NOBOOST=1 -j8 static`  
-`mkdir -p /usr/bin/assimp`  
-`mkdir -p /usr/bin/assimp/include`  
-`mkdir -p /usr/bin/assimp/lib`  
-`cp ../bin/mingw/libassimp.a /usr/bin/assimp/lib`  
-`cp -r ../include/* /usr/bin/assimp/include`  
+`mkdir -p /usr/include/assimp`  
+`cp ../bin/mingw/libassimp.a /usr/lib`  
+`cp -r ../include/* /usr/include/assimp`  
 
-Now everything should be prepared. From Code::Blocks, open the project definition (EphenationClient.cbp) in the EphenationClient folder. The project has already defined compiler flags, making sure all newly installed libraries and header files will be found. To compile, choose either “Debug” or “Release”. There are still some libraries that are automatically included in the EphenationClient source code, in the folder “win32”. Those do not need to be downloaded separately. They should work as is, but can possibly be updated to newer versions if appropriate. The reason for this is that these libraries do not have installation scripts that can be used for the MinGW environment.
+Now everything should be prepared.
+There are two alternative ways to build the project.
+From Code::Blocks, open the project definition (EphenationClient.cbp) in the EphenationClient folder. The project has already defined compiler flags, making sure all newly installed libraries and header files will be found. To compile, choose either “Debug” or “Release”. There are still some libraries that are automatically included in the ephenation-client source code, in the folder “contrib/win32”. Those do not need to be downloaded separately. They should work as is, but can possibly be updated to newer versions if appropriate. The reason for this is that these libraries do not have installation scripts that can be used for the MinGW environment.
 
 It is also also possible to compile directly from the MinGW command prompt: “make -f Makefile.mingw”.
