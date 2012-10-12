@@ -13,4 +13,9 @@ The following packages are needed. In Ubuntu 12.04, most of them are available d
 * glfw 2.7.1 (dowloaded separately) http://www.glfw.org/download.html
 * libassimp-dev 2.0.863+dfsg-2
 
+Download libRocket from https://github.com/lloydw/libRocket.   
+`cmake .`   
+`make`   
+`sudo make install`   
+
 Then do "make" to build (using Makefile). There is also a predefined project for Code::Blocks.
