@@ -19,7 +19,13 @@ Instead of defining "issues" for everything, this is a list of possibilities and
 * Show chunk borders on the minimap and the full map.
 
 # In-game dialogs
-* The dialog for configuring an activation block need to be defined as an in-game dialog. Currently, an external dialog is popped up, which will sometimes not be visible to the player.
+libRocket will be used for dialogs.
+All dialogs will gradually be redesigned using libRocket.
+This gives some really exciting possibilities:
+* Using libRocket, I can now present information in a pretty and flexible way. When the players steps into a trap, the owner of the trap can configure what message to produce. I just realised that this message, which will be shown in a libRocket document, can contain any type of libRocket-supported html formatting. That also includes the possibilities to select pictures for backgrounds, etc.
+* Not only that, but it is possible to create proper forms, including choice elements and buttons. That would allow for interactive dialogs, where the adventure depends on the player choices.
+* Another possibility with libRocket is to produce a document that is projected onto a wall in the game. That would allow for the adventure designer to create any type of "painting" or thing they want to show.
+* Yet another possibility is to allow dialogs to be persistent. The player shall be able to move them, minimize them, or close them, at will.
 
 # Camera management
 * Sometimes, the view will show things behind walls. This happens when the camera is too near walls. Either an algorithm can be used that prevents the camera from coming too near, or a mechanism that shows a replacement instead of what is behind the wall.
