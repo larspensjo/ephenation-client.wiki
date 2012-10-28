@@ -1,4 +1,5 @@
-The G-buffer (geometry buffer) is used for deferred shading.
+A G-buffer (geometry buffer) is used for deferred shading.
+For a more detailed explanation, see blog entry [Deferred shading, part 2](http://ephenationopengl.blogspot.se/2012/10/deferred-shader-part-2.html)
 It consists of information as shown below.
 It is important to not use more data for the G buffer than what is necessary. One reason is that it will consume RAM from the graphics card, but a more important reason is that it will require a high volume of data being transferred for every pixel.
 All buffers used for for the deferred shading are allocated by the RenderControl class.
