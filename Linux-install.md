@@ -17,5 +17,6 @@ Download libRocket from https://github.com/lloydw/libRocket.
 `cmake .`   
 `make`   
 `sudo make install`   
+I had to do a `sudo ldconfig` also, to make sure the dynamically linked files were found.
 
-Then do "make" to build (using Makefile). There is also a predefined project for Code::Blocks.
+Go back to ephenation-client/Source, and then do "make" to build (using Makefile). There is also a predefined project for Code::Blocks.
