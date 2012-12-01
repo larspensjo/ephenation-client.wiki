@@ -11,7 +11,7 @@ The following packages are needed. In Ubuntu 12.04, most of them are available d
 * fluid, libfltk1.3-dev
 * libglew-dev 1.6.0 (dowloaded separately) http://sourceforge.net/projects/glew/files/glew/1.6.0/
 * glfw 2.7.1 (dowloaded separately) http://www.glfw.org/download.html
-* libassimp-dev 2.0.863+dfsg-2
+* libassimp-dev 2.0.863+dfsg-2 (with previous version of Ubuntu, this is not included)
 
 Download libRocket from https://github.com/lloydw/libRocket.   
 `cmake .`   
