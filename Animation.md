@@ -13,3 +13,6 @@ Some assumptions (TBC):
 Based on monster state, select the appropriate animation.
 
 The models are stored in the folder "models/*.dae". The parsing of the models and drawing of animations is done in BlenderModel.cpp. The name of the file would indicate that it is targeted for Blender, but that is not really the case. It should work with any Assimp model.
+
+
+The idea with a "resting" animation is something to use when a player or monster is not moving. As it currently is, some monsters will simply halt in mid-step, with one foot in the air. There is a simple logic that will add a time offset into the animation sequence, to select a frame from the running animation that is best suited for a "resting pose". It is a simple work-around that doesn't look really good.
