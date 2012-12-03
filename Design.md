@@ -16,5 +16,5 @@ This string manipulation is done from a common base, in [shaders/shader.cpp](htt
 # Threads
 Multiple threads are created:
 * Main thread will handle all OpenGL.
-* One thread will manage the streaming of sound data.
-* A couple of threads are used as a computation pool. If the CPU has N cores (including hyper threading), then N-1 threads will be used. This computation pool is not limited to anything special, and are currently used for load and transforming the binary data of chunks into the list of visible surfaces.
+* One thread will manage the streaming of sound data [SoundControl.h](https://github.com/larspensjo/ephenation-client/blob/master/Source/SoundControl.h).
+* A couple of threads are used as a computation pool [ChunkProcess.h](https://github.com/larspensjo/ephenation-client/blob/master/Source/ChunkProcess.h). If the CPU has N cores (including hyper threading), then N-1 threads will be used. This computation pool is not limited to anything special, and are currently used for load and transforming the binary data of chunks into the list of visible surfaces.
