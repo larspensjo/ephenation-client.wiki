@@ -19,6 +19,7 @@ Otherwise, an empty chunk is created, which will be added to the map. A request 
 
 ### chunkcache.cpp: LoadChunkFromCache()
 The compressed data is simply loaded. Nothing else is done here.
+To save communication bandwidth, the chunks are permanently stored into the file system of the client. One file for each chunk. These files will not be updated unless the server sends a new checksum, or the server sends a command to update one of the blocks in a chunk. If a chunk is found in the cache, it is not requested from the server. Only the checksum is verified.
 
 ### parse.cpp: ParseChunk()
 This function is called when a compressed chunk is received from the server. It will only initiate basic facts about the chunk and initiate the compressed data. A job will be sent to the thread pool to request unpacking of the chunk.
