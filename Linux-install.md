@@ -1,4 +1,4 @@
-The following packages are needed. In Ubuntu 12.04, most of them are available directly through the package manager.
+The following packages are needed. In Ubuntu 12.04, most of them are available directly through the package manager. Sometimes, the graphics drivers are not the latest. Make sure the proprietary drivers are enabled from NVIDIA or ATI/AMD. For example, use jockey-kde or jockey-gtk.
 
 * g++
 * OpenGL (don't remember the package name, freeglut will bring most of them)
