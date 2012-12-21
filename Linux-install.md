@@ -12,6 +12,7 @@ The following packages are needed. In Ubuntu 12.04, most of them are available d
 * glew 1.6.0+ (libglew-dev) (dowloaded separately) http://sourceforge.net/projects/glew/files/glew/1.6.0/
 * glfw 2.7.1+ (libglfw-dev) (dowloaded separately) http://www.glfw.org/download.html
 * libassimp-dev 2.0.863+dfsg-2 (with previous version of Ubuntu, this is not included)
+* FreeType6 (libfreetype6-dev), used by libRocket.
 
 Download libRocket from https://github.com/lloydw/libRocket.   
 `cmake .`   
