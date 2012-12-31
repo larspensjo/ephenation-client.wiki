@@ -1,4 +1,6 @@
-This is the overall design of the Ephenation client
+This is the overall design of the Ephenation client.
+As being a project developed on free time, results have had priority before good design.
+This can be seen in some cases with fat class design, as well as too many interdependencies leading to problems of flexibility.
 # Deferred shading
 The deferred shader compiles data from the [[G-buffer]].
 
