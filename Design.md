@@ -20,3 +20,8 @@ Multiple threads are created:
 * Main thread will handle all OpenGL.
 * One thread will manage the streaming of sound data [SoundControl.h](https://github.com/larspensjo/ephenation-client/blob/master/Source/SoundControl.h).
 * A couple of threads are used as a computation pool [ChunkProcess.h](https://github.com/larspensjo/ephenation-client/blob/master/Source/ChunkProcess.h). If the CPU has N cores (including hyper threading), then N-1 threads will be used. This computation pool is not limited to anything special, and are currently used for load and transforming the binary data of chunks into the list of visible surfaces.
+
+# [[Communication]]
+This section describes the basic communication between the client and the server.
+
+The protocol is describe in detail at [Ephenation communication protocol](https://docs.google.com/document/d/1VyCXrjmRBkaOW54-Twm03S1Ku5b3shwouyT7eVwfTPQ/edit)
