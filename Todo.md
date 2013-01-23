@@ -51,3 +51,8 @@ This gives some really exciting possibilities:
 
 # Resource allocation
 * Chunks are not freed from RAM. Sooner or later, the game client will run out of RAM and crash. But it seems to take a while.
+
+# User defined objects
+The idea is to allow users to define objects.
+These can then be instantiated where wanted.
+See [[User defined objects]] for design ideas.
