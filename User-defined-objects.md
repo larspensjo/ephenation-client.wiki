@@ -21,3 +21,12 @@ For now, I think the same message can be used in both directions (between the cl
 1. Add logic in the server for loading and saving the assembly definition of objects (to the MongoDB I think we said).
 1. Add logic in the server to manage objects that are present in the game. There is also a need to throw away instances of objects if no player is nearby (just like monsters). Otherwise, the memory use of the server would grow too much.
 1. A mechanism is needed on the server for object instantiation. That is, if there is a defined object, a drawing so to speak, then it shall be possible to make an instance of it.
+
+#Design - Client Side
+1) UDO representation(common to server/client): The UDO is represented as a list of blocks. The blocks that belong to the UDO are stored as offsets from the chunk(stored relative to the chunk).
+Now, we have two representations of the UDO.
+a) Model::UDO
+b) View::UDO
+- Model::UDO: Contains the data in which the blocks are stored as relative offsets to chunk. This data cannot be used for drawing with the view.
+- View::UDO: Contains data that can be used by the view for drawing. This data needs to be in a format/mesh such that BlenderModel can use this for animations.
+  
