@@ -25,3 +25,7 @@ Multiple threads are created:
 This section describes the basic communication between the client and the server.
 
 The protocol is describe in detail at [Ephenation communication protocol](https://docs.google.com/document/d/1VyCXrjmRBkaOW54-Twm03S1Ku5b3shwouyT7eVwfTPQ/edit)
+
+# Construction mode
+When the player enters [[Construction mode]], the display will change.
+A menu on the right side shows available block types.
