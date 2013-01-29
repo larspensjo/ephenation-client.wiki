@@ -29,3 +29,16 @@ The protocol is describe in detail at [Ephenation communication protocol](https:
 # Construction mode
 When the player enters [[Construction mode]], the display will change.
 A menu on the right side shows available block types.
+
+# Naming convention
+The following prefixes are used on names.
+The purpose is to have a prefix that says something of the usage, but not of the type.
+
+'f': On member variables (not member functions).   
+'s': Static variable or function.   
+'g': Global variable or function.   
+Member functions use an initial upper case letter.   
+Arguments and local variables use an initial lower case letter.   
+Class names have an initial upper case letter.   
+References to local member functions are done with the prefix "this->".   
+In general, CamelBack naming is used for composed words instead of '_'.   
