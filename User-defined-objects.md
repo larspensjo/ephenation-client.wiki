@@ -1,4 +1,4 @@
-These are the design ideas for user defined objects.
+These are the design ideas for user defined objects (UDO).
 A user defined object is something that the player can design, upload to the server, and
 then instantiate anywhere inside the players territory.
 # Client side
@@ -27,6 +27,8 @@ For now, I think the same message can be used in both directions (between the cl
 Now, we have two representations of the UDO.
 a) Model::UDO
 b) View::UDO
-- Model::UDO: Contains the data in which the blocks are stored as relative offsets to chunk. This data cannot be used for drawing with the view.
+- Model::UDO: Contains the data in which the blocks are stored as relative offsets to chunk. This data cannot be used for drawing with the view. It also contains the ID of the object.
+This is 0 when the player creates an object first time, but will get a unique number when the
+client receives the object definition from the server.
 - View::UDO: Contains data that can be used by the view for drawing. This data needs to be in a format/mesh such that BlenderModel can use this for animations.
   
