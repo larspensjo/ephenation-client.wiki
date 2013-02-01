@@ -1,6 +1,8 @@
 This is the overall design of the Ephenation client.
 As being a project developed on free time, results have had priority before good design.
 This can be seen in some cases with fat class design, as well as too many interdependencies leading to problems of flexibility.
+
+Doxygen is used to produce documentation, see result at http://larspensjo.github.com/ephenation-client/.
 # Deferred shading
 The deferred shader compiles data from the [[G-buffer]].
 
@@ -42,3 +44,14 @@ Arguments and local variables use an initial lower case letter.
 Class names have an initial upper case letter.   
 References to local member functions are done with the prefix "this->".   
 In general, CamelBack naming is used for composed words instead of '_'.   
+
+# Model/View/Controller
+![pict](http://upload.wikimedia.org/wikipedia/commons/f/fd/MVC-Process.png)   
+The client source code is structured according to the [MVC pattern](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller).
+This is enforced using [namespaces](http://larspensjo.github.com/ephenation-client/namespaces.html).
+The principle for using namespaces is to use a "using" statement only in the cpp file,
+and only for the namespace that the implementation belongs to.
+That way, it is clear what function calls are to other namespaces.
+
+At the time of this writing, the separation into Model, View and Controller is not complete.
+Also, there are dependencies in both directions.
