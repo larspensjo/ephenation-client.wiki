@@ -17,3 +17,6 @@ Download libRocket from https://github.com/lloydw/libRocket.
 I had to do a `sudo ldconfig /usr/local/lib/x86_64-linux-gnu/` also, to make sure the dynamically linked files were found.
 
 Go back to ephenation-client/Source, and then do "make" to build (using Makefile). There is also a predefined project for Code::Blocks.
+
+One some linux variants, you don't get the latest OpenGL driver from the vendor.
+Doing `sudo apt-get install fglrx` can help this for AMD.
