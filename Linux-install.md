@@ -1,4 +1,6 @@
-The following packages are needed. In Ubuntu 12.10 or Mint 14, most of them are available directly through the package manager. Sometimes, the graphics drivers are not the latest. Make sure the proprietary drivers are enabled from NVIDIA or ATI/AMD. For example, use jockey-kde or jockey-gtk (now replaced).
+The following packages are needed. In Ubuntu 12.10 or Mint 14, most of them are available directly through the package manager. Sometimes, the graphics drivers are not the latest.
+Make sure the proprietary drivers are enabled from NVIDIA or ATI/AMD.
+For example, use packages fglrx for AMD, or nvidia-current-updates and nvidia-current-settings-updates for NVIDIA.
 
 * g++
 * OpenGL (don't remember the package name, freeglut will bring most of them)
