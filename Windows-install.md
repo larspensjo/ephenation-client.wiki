@@ -14,15 +14,6 @@ In the same place as the toolchain settings, choose the tab “Additional paths�
 `make`  
 `make install`  
 1. Download and unpack GLEW source files, The OpenGL Extension Wrangler Library. The current version used by Ephenation is 1.7.0 or better. From a MinGW shell, do `make` and `make install`.
-1. Download and unpack FLTK 1.3, the Fast Light Toolkit. Install as follows:  
-`./configure --prefix=/usr`  
-`make`  
-`make install`  
-1. Download and unpack Assimp 2.0. This version contains a special support for MinGW. Start a MinGW shell, and go to the “code” sub folder. Execute the following commands. There is no automatic “make install” for MinGW.  
-`make -f makefile.mingw NOBOOST=1 -j8 static`  
-`mkdir -p /usr/include/assimp`  
-`cp ../bin/mingw/libassimp.a /usr/lib`  
-`cp -r ../include/* /usr/include/assimp`  
 
 Now everything should be prepared.
 There are two alternative ways to build the project.
