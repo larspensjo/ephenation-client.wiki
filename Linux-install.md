@@ -11,10 +11,10 @@ The following packages are needed. In Ubuntu 12.10 or Mint 14, most of them are 
 * FreeType6 (libfreetype6-dev), used by libRocket.
 
 Download libRocket from https://github.com/lloydw/libRocket.   
-`cmake .`   
-`make`   
+`cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr .`   
+`make `   
 `sudo make install`   
-I had to do a `sudo ldconfig /usr/local/lib/x86_64-linux-gnu/` also, to make sure the dynamically linked files were found.
+I had to do a `sudo ldconfig` also, to make sure the dynamically linked files were found.
 
 Go back to ephenation-client/Source, and then do "make" to build (using Makefile). There is also a predefined project for Code::Blocks.
 
