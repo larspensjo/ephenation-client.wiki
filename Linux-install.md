@@ -12,7 +12,8 @@ For example, use packages fglrx for AMD, or nvidia-current-updates and nvidia-cu
 * libassimp-dev 3.0 (with previous version of Ubuntu, this is not included)
 * FreeType6 (libfreetype6-dev), used by libRocket.
 
-Download libRocket from https://github.com/lloydw/libRocket.   
+Clone libRocket from https://github.com/larspensjo/libRocket.git.
+It is a forked version, verified to work with Ephenation.   
 `cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr .`   
 `make `   
 `sudo make install`   
