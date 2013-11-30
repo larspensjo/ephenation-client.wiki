@@ -15,6 +15,7 @@ In the same place as the toolchain settings, choose the tab â€œAdditional pathsâ
 `make`  
 `make install`  
 1. Download and unpack GLEW source files, The OpenGL Extension Wrangler Library. The current version used by Ephenation is 1.7.0 or better. From a MinGW shell, do `make` and `make install`.
+1. Execute the "contrib\win32\OpenAL\redist\oalinst.exe" to install the OPENAL.DLL.
 
 Now everything should be prepared.
 There are two alternative ways to build the project.
