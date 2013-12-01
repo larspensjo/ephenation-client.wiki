@@ -11,8 +11,8 @@ For example, use packages fglrx for AMD, or nvidia-current-updates and nvidia-cu
 * glfw 2.7.1+ (libglfw-dev) (dowloaded separately) http://www.glfw.org/download.html
 * libassimp-dev 3.0 (with previous version of Ubuntu, this is not included)
 * FreeType6 (libfreetype6-dev), used by libRocket.
-* libudev-dev
-* libxinerama-dev
+* libudev-dev (needed by Oculus Rift)
+* libxinerama-dev (needed by Oculus Rift)
 * cmake
 
 Clone libRocket from https://github.com/larspensjo/libRocket.git.
