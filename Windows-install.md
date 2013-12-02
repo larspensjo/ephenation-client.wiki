@@ -1,4 +1,6 @@
 The client is developed in the MinGW environment, using the Code::Block IDE.
+Notice that the project uses git submodules.
+You need to do ```git submodules init``` and ```git submodules update```.
 
 1. Install [MinGW](http://www.mingw.org/wiki/Getting_Started) at C:\MinGW. The set-up currently depends on this path. Select the option to include the c++ compiler and MSYS basic system (the minimal system). The developer toolkit isn’t needed. This will install the compilers and standard libraries. The installer program is rather small, but will automatically download what is needed. gcc version 4.7 is required.
 
