@@ -5,6 +5,7 @@ Information about how to play the game: [[Playing]].
 
 To build and install in Windows environment, see [[Windows install]].
 To build and install in a Linux environment, see [[Linux build]].
+To install the Linux client from a deb package, see [[Linux install]].
 For development environment information, see [[Development environment]].
 
 Information how to run the client can be found at [[Running the client]].
