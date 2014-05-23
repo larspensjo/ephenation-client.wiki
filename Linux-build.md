@@ -17,7 +17,7 @@ For example, use packages fglrx for AMD, or nvidia-current-updates and nvidia-cu
 
 Clone libRocket from https://github.com/larspensjo/libRocket.git.
 It is a forked version, verified to work with Ephenation.   
-`cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr .`   
+`cd Build; cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr .`   
 `make `   
 `sudo make install`   
 I had to do a `sudo ldconfig` also, to make sure the dynamically linked files were found.
